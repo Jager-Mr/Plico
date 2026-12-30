@@ -3,8 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jager-Mr/Plico/releases/latest"><b>⬇️ Scarica Plico</b></a>
-  &nbsp;·&nbsp; <a href="https://plico.entangly.app">Sito</a>
+  <a href="https://github.com/Jager-Mr/Plico/releases/latest"><img src="immagini/scarica.png" alt="Scarica Plico, gratis per Android" width="420"></a>
+</p>
+
+<p align="center">
+  <a href="https://plico.entangly.app">Sito</a>
   &nbsp;·&nbsp; <a href="https://plico.entangly.app/privacy.html">Privacy</a>
   &nbsp;·&nbsp; <a href="mailto:supporto.plico@gmail.com">Aiuto</a>
 </p>
