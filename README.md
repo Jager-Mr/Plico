@@ -11,20 +11,7 @@
 
 **Plico** riunisce in una sola app quello che di solito ne richiede tre: leggere e modificare i PDF, scansionare i documenti con la fotocamera e tenere in ordine i propri libri. È gratuita, in italiano e senza pubblicità.
 
-<table>
-  <tr>
-    <td width="25%"><img src="immagini/inizio.png" alt="La schermata iniziale, con strumenti e documenti recenti"></td>
-    <td width="25%"><img src="immagini/scansiona.png" alt="La fotocamera che scansiona un documento"></td>
-    <td width="25%"><img src="immagini/libri.png" alt="La biblioteca dei libri"></td>
-    <td width="25%"><img src="immagini/ascolta.png" alt="Un libro letto ad alta voce"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Documenti</b></td>
-    <td align="center"><b>Scansioni</b></td>
-    <td align="center"><b>Libri</b></td>
-    <td align="center"><b>Lettura ad alta voce</b></td>
-  </tr>
-</table>
+<p align="center"><img src="immagini/schermate.png" alt="Quattro schermate di Plico: documenti, scansioni, libri e lettura ad alta voce" width="100%"></p>
 
 ## Cosa puoi fare
 
