@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://github.com/Jager-Mr/Plico/releases/latest"><img src="immagini/copertina.png" alt="Plico: PDF, scansioni e libri in una sola app Android" width="100%"></a>
+  <a href="https://plico.entangly.app"><img src="immagini/copertina.png" alt="Plico: PDF, scansioni e libri in una sola app Android" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jager-Mr/Plico/releases/latest"><img src="immagini/scarica.png" alt="Scarica Plico, gratis per Android" width="420"></a>
+  <a href="https://github.com/Jager-Mr/Plico/releases/download/v1.0.0/Plico.v1.0.0.apk"><img src="immagini/scarica.png" alt="Scarica Plico, gratis per Android" width="420"></a>
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@
 
 ## Come si installa
 
-1. Apri [l'ultima versione](https://github.com/Jager-Mr/Plico/releases/latest) dal telefono e scarica il file che finisce in `.apk`.
+1. Dal telefono, tocca **Scarica Plico** qui sopra: il download parte subito.
 2. Aprilo. Android chiede il permesso di installare app da questa fonte: accettalo.
 3. Apri Plico: una breve guida ti mostra le cose principali.
 
