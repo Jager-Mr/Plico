@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jager-Mr/Plico/releases/download/v1.0.1/Plico.v1.0.1.apk"><img src="immagini/scarica.png" alt="Scarica Plico, gratis per Android" width="420"></a>
+  <a href="https://github.com/Jager-Mr/Plico/releases/download/v1.0.2/Plico.v1.0.2.apk"><img src="immagini/scarica.png" alt="Scarica Plico, gratis per Android" width="420"></a>
 </p>
 
 <p align="center">
